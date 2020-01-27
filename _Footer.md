@@ -1,4 +1,5 @@
 You can get additional information on the following page
+
 https://gbatemp.net/threads/how-to-hack-the-leapfrog-leapstergs-handheld-console.479301/
 
 You can also download additional Cores, in a zip file, then you can copy to /usr/lib/libretro/ on your device
