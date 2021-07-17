@@ -1,7 +1,7 @@
 **17/07/2021** (added by andymcca)
 
 **Gmenu2x ported**
-romanaOne on the gbatemp forum has ported gmenu2x which is a frontend allowing quick access to Retroleap and other games/apps!  
+romanaOne on the gbatemp forum has ported gmenu2x which is a frontend allowing quick access to Retroleap and other games/apps!  Please be aware that this is only for the LeapsterGS Explorer.
 > More info on gmenu2x here - [https://wiki.dingoonity.org/index.php?title=Gmenu2x](https://wiki.dingoonity.org/index.php?title=Gmenu2x)
 > romanaOne's post including link to gmenu2x for Retroleap zip - [https://gbatemp.net/threads/how-to-hack-the-leapfrog-leapstergs-handheld-console.479301/#post-8932355](https://gbatemp.net/threads/how-to-hack-the-leapfrog-leapstergs-handheld-console.479301/#post-8932355)
 
