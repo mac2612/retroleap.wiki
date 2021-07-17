@@ -1,4 +1,4 @@
-17/07/2021 (added by andymcca)
+**17/07/2021** (added by andymcca)
 
 **Gmenu2x ported**
 romanaOne on the gbatemp forum has ported gmenu2x which is a frontend allowing quick access to Retroleap and other games/apps!  
@@ -11,15 +11,13 @@ romanaOne on the gbatemp forum has ported gmenu2x which is a frontend allowing q
 **Additional notes based on recent testing and experimenting**
 > The cores referenced in the buildroot are now very old (e.g. mgba 0.5.2, current version is 0.9.3!), and some do not compile due to issues which have since been resolved (e.g. pcsx-rearmed duplicate function issue, this was resolved in 2019).  I have been building cores from the relevant github repositories using a workaround, and I will share these and a solution when I have more time.
 
-09/12/2018
+**09/12/2018**
 
-You can get additional information on the following page
+You can get additional information on the following page -
+> https://gbatemp.net/threads/how-to-hack-the-leapfrog-leapstergs-handheld-console.479301/
 
-https://gbatemp.net/threads/how-to-hack-the-leapfrog-leapstergs-handheld-console.479301/
-
-You can also download additional Cores, in a zip file, then you can copy to /usr/lib/libretro/ on your device
-
-https://gbatemp.net/attachments/cores-zip.189374/
+You can also download additional Cores, in a zip file, that you can copy to /usr/lib/libretro/ on your device -
+> https://gbatemp.net/attachments/cores-zip.189374/
 
 * fmsx - MSX Emulator
 * gambatte* - Game Boy Color emulator
