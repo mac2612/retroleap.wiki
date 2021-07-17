@@ -8,8 +8,9 @@
 **Not all LeapPad 2s are the same....further Info at Spiffy Hacks**
 > There is a thread over at the Spiffy Hacks forum [https://spiffyhacks.com/thread-1187.html](https://spiffyhacks.com/thread-1187.html) regarding retroleap, which contains more useful information including button mapping fixes for variant LeapPad2 boards.
 
-**Additional notes based on recent testing and experimenting**
+**Additional notes on cores based on recent testing and experimenting**
 > The cores referenced in the buildroot are now very old (e.g. mgba 0.5.2, current version is 0.9.3!), and some do not compile due to issues which have since been resolved (e.g. pcsx-rearmed duplicate function issue, this was resolved in 2019).  I have been building cores from the relevant github repositories using a workaround, and I will share these and a solution when I have more time.
+> The included version of gpSP appears to work more reliably by disabling the Dynarec (load a game, go back to the Quick Menu, then Options and disable Dynamic Recompiler).  For example, Mario Golf Advance Tour will usually restart back to BIOS on player selection, but disabling the Dynarec allows you to go all the way in-game.
 
 **09/12/2018**
 
