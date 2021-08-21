@@ -1,3 +1,9 @@
+**21/08/2021** (added by andymcca)
+
+**New Git Repository for Compiled Cores**
+> I have started adding compiled cores to a new repository at [https://github.com/andymcca/libretro-cores-leap](https://github.com/andymcca/libretro-cores-leap).  These will either be based on git snapshots or core releases as appropriate. These can be downloaded and then added to a Retroleap installation (LF2000 and LF3000 devices only) using scp or WinSCP.
+
+
 **17/07/2021** (added by andymcca)
 
 **Gmenu2x ported**
