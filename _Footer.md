@@ -1,10 +1,10 @@
-**21/08/2021** (added by andymcca)
+## **21/08/2021** (added by andymcca)
 
 **New Git Repository for Compiled Cores**
 > I have started adding compiled cores to a new repository at [https://github.com/andymcca/libretro-cores-leap](https://github.com/andymcca/libretro-cores-leap).  These will either be based on git snapshots or core releases as appropriate. These can be downloaded and then added to a Retroleap installation (LF2000 and LF3000 devices only) using scp or WinSCP.
 
 
-**17/07/2021** (added by andymcca)
+## **17/07/2021** (added by andymcca)
 
 **Gmenu2x ported**
 > romanaOne on the gbatemp forum has ported gmenu2x which is a frontend allowing quick access to Retroleap and other games/apps!  Please be aware that this is only for the LeapsterGS Explorer.
@@ -18,7 +18,7 @@
 > The cores referenced in the buildroot are now very old (e.g. mgba 0.5.2, current version is 0.9.3!), and some do not compile due to issues which have since been resolved (e.g. pcsx-rearmed duplicate function issue, this was resolved in 2019).  I have been building cores from the relevant github repositories using a workaround, and I will share these and a solution when I have more time.
 > The included version of gpSP appears to work more reliably by disabling the Dynarec (load a game, go back to the Quick Menu, then Options and disable Dynamic Recompiler).  For example, Mario Golf Advance Tour will usually restart back to BIOS on player selection, but disabling the Dynarec allows you to go all the way in-game.
 
-**09/12/2018**
+## **09/12/2018**
 
 You can get additional information on the following page -
 > https://gbatemp.net/threads/how-to-hack-the-leapfrog-leapstergs-handheld-console.479301/
